@@ -15,7 +15,7 @@
 12. [Contact](#contact)
 
 ## Introduction
-Welcome to the Darkyntel Management System Wiki! This resource provides comprehensive documentation for the ongoing project aimed at simplifying event management tasks for Darkyntel.
+Welcome to the Darkyntel Management System Wiki! This resource provides comprehensive documentation for the ongoing project aimed at simplifying event management tasks for Darkyntel NPO.
 
 ## Features
 1. **User Authentication:**
