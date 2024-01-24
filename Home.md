@@ -6,13 +6,14 @@
 3. [Setup](#setup)
 4. [User Authentication](#user-authentication)
 5. [Dashboard](#dashboard)
-6. [Program Management](#program-management)
-7. [Participant Management](#participant-management)
-8. [Results](#results)
-9. [View Results](#view-results)
-10. [Logout and Exit](#logout-and-exit)
-11. [Contributing](#contributing)
-12. [Contact](#contact)
+6. [School Management](#school-management)
+7. [Program Management](#program-management)
+8. [Participant Management](#participant-management)
+9. [Results](#results)
+10. [View Results](#view-results)
+11. [Logout and Exit](#logout-and-exit)
+12. [Contributing](#contributing)
+13. [Contact](#contact)
 
 ## Introduction
 Welcome to the Darkyntel Management System Wiki! This resource provides comprehensive documentation for the ongoing project aimed at simplifying event management tasks for Darkyntel NPO.
@@ -25,6 +26,33 @@ Welcome to the Darkyntel Management System Wiki! This resource provides comprehe
 2. **Dashboard:**
    - Upon successful login, users are directed to the dashboard.
    - The dashboard provides an overview of relevant information.
+
+3. **School Management:**
+    Input Fields:
+      - School Name
+      - Location
+      - Program
+      - Date
+      - Description
+      - Participants
+
+    User Actions:
+   - Save: Save school details.
+   - Edit: Edit existing school information.
+   - Delete: Delete selected school entry.
+   - Search: Search for a specific school.
+
+    How to Run:
+   - Ensure you have Python3 installed.
+   - Run the script using the command: `python3 schools.py`
+
+    Usage:
+   - Launch the application to access the GUI.
+   - Enter school details in the provided input fields.
+   - Use buttons for Save, Edit, Delete actions.
+   - Utilize the Search feature to find specific schools.
+   - View the school details in the interactive Treeview.
+
 
 3. **Program Management:**
    - Users can access the "Program" section to manage program details.
