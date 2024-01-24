@@ -28,36 +28,12 @@ Welcome to the Darkyntel Management System Wiki! This resource provides comprehe
    - The dashboard provides an overview of relevant information.
 
 3. **School Management:**
-    Input Fields:
-      - School Name
-      - Location
-      - Program
-      - Date
-      - Description
-      - Participants
-
-    User Actions:
-   - Save: Save school details.
-   - Edit: Edit existing school information.
-   - Delete: Delete selected school entry.
-   - Search: Search for a specific school.
-
-    How to Run:
-   - Ensure you have Python3 installed.
-   - Run the script using the command: `python3 schools.py`
-
-    Usage:
-   - Launch the application to access the GUI.
-   - Enter school details in the provided input fields.
-   - Use buttons for Save, Edit, Delete actions.
-   - Utilize the Search feature to find specific schools.
-   - View the school details in the interactive Treeview.
-
+    - The "Schools" section enables users to manage school details,
 
 3. **Program Management:**
    - Users can access the "Program" section to manage program details.
    - Form fields include program name, duration, charges, and description.
-   - Functionalities such as save, update, delete, clear, and search are being implemented.
+   - Functionalities such as save, update, delete, clear, and search are implemented.
 
 4. **Participant Management:**
    - The "Participant" section enables users to manage participant details, including names and IDs.
@@ -100,8 +76,59 @@ Under development.
 ## Dashboard
 Under development.
 
+
+## School Management
+    Features
+    Input Fields:
+        - School Name
+        - Location
+        - Program
+        - Date
+        - Description
+        - Participants
+
+    User Actions:
+        - Save: Save school details.
+        - Edit: Edit existing school information.
+        - Delete: Delete selected school entry.
+        - Search: Search for a specific school.
+
+    How to Run:
+        - Ensure you have Python3 installed.
+        - Run the script using the command: `python3 menus/schools.py`
+
+      Usage:
+        - Launch the application to access the GUI.
+        - Enter school details in the provided input fields.
+        - Use buttons for Save, Edit, Delete actions.
+        - Utilize the Search feature to find specific schools.
+        - View the school details in the interactive Treeview.
+
 ## Program Management
-Under development.
+
+     Features:
+     Input Fields:
+        - Program Name
+        - Duration
+        - Charges
+        - Description
+
+     User Actions:
+        - Save: Save program details.
+        - Edit:Edit existing program information.
+        - Delete: Delete selected program entry.
+        - Search: Search for a specific program.
+
+     How to Run:
+        - Ensure you have Python installed.
+        - Run the script using the command: `python3 menus/programs.py`
+
+     Usage:
+        - Launch the application to access the Program Management GUI.
+        - Enter program details in the provided input fields.
+        - Use buttons for Save, Edit, Delete actions.
+        - Utilize the Search feature to find specific programs.
+        - View the program details in the interactive Treeview.
 
 ## Participant Management
 Under development.
