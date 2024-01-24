@@ -131,7 +131,58 @@ Under development.
         - View the program details in the interactive Treeview.
 
 ## Participant Management
-Under development.
+    Key Features:
+    Participant Details Entry:
+
+       * Name
+       * Age
+       * Gender
+       * School
+       * Program
+       * Notes
+
+   Functional Buttons:
+
+       * Save
+       * Edit
+       * Delete
+
+   Search Functionality:
+
+       * Search participants by name
+
+   Display of Participant Details:
+ 
+       * Organized table view
+       * Columns: Gender ID, Name, Age, Gender, School, Program
+
+   How to Use:
+       1. Save Participant Details:
+
+           * Fill in the participant information in the respective entry fields.
+           * Click the "Save" button to store the details in the system.
+
+       2. Edit Participant Details:
+           * Select a participant from the displayed table.
+           * Click the "Edit" button to modify existing participant details.
+           * Update the necessary information and save the changes.
+
+       3. Delete Participant:
+           * Choose a participant from the displayed table.
+           * Click the "Delete" button to remove the participant from the system.
+
+       4. Search for Participants:
+           * Enter the name of the participant in the search field.
+           * Click the "Search" button to find and display the participant in the table.
+
+   How to Run:
+ 
+           python your_participants.py
+
+
+Contribution:
+
+          * Feel free to explore, contribute, or customize the ParticipantClass as per your requirements. Your feedback and enhancements are highly appreciated.
 
 ## Results
 Under development.
